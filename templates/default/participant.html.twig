@@ -1,0 +1,50 @@
+{% extends 'base.html.twig' %}
+{% block title %} Commission Nationale Fondation Rotary {% endblock%}
+{% block body %}
+    <main>
+        <div class="container">
+            <div class="d-flex justify-content-center align-items-center align-content-center" style="height: 100vh;">
+                <div class="card w-100 shadow border-0">
+                    <div class="row g-0">
+                        <div class="col-md-6">
+                            <figure class="overflow-auto p-3">
+                                <img src="{{ asset('image/seminaire3.png') }}" alt="" class="img-fluid d-block d-md-none">
+                                <img src="{{ asset('image/seminaire2.png') }}" alt="" class="img-fluid d-none d-md-block">
+                            </figure>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card-body">
+                                <h5 class="card-title h3 text-center color-main fw-semibold">Formulaire d'inscription</h5>
+                                <div class="row row-cols-1 form-group mt-5">
+                                    <div class="col mt-3">
+                                        <label for="" class="form-label fst-italic">Nom de famille</label>
+                                        <input type="text" class="form-control fw-semibold" value="{{ participant.nom }}" disabled>
+                                    </div>
+                                    <div class="col mt-3">
+                                        <label for="" class="form-label fst-italic">Prénoms</label>
+                                        <input type="text" class="form-control fw-semibold" value="{{ participant.prenom }}" disabled>
+                                    </div>
+                                    <div class="col mt-3">
+                                        <label for="" class="form-label fst-italic">Club</label>
+                                        <input type="text" class="form-control fw-semibold" value="{{ participant.club }}" disabled>
+                                    </div>
+                                    <div class="col mt-3">
+                                        <label for="" class="form-label fst-italic">Poste dans le club</label>
+                                        <input type="text" class="form-control fw-semibold" value="{{ participant.poste }}" disabled>
+                                    </div>
+                                    <div class="col mt-3">
+                                        <label for="" class="form-label fst-italic">Contact WhatsApp</label>
+                                        <input type="text" class="form-control fw-semibold" value="{{ participant.contact }}" disabled>
+                                    </div>
+                                    <div class="col text-end mt-5">
+                                        <a href="{{ path('app_home') }}" class="btn btn-outline-secondary px-5 py-2 rounded-0">Retour</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+{% endblock %}
